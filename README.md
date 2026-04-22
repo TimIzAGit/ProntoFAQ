@@ -1,6 +1,6 @@
 # Pronto Help Center — Document Library
 
-![Pronto Logo](/ProntoFAQ/assets/Pronto.png)
+![Pronto Logo](/ProntoFAQ/Pronto.png)
 
 This repository contains the official FAQ and support documentation for **Pronto**, a food delivery platform connecting customers, restaurant partners, and delivery drivers. The documents are intended for use by restaurant partners (merchants) and cover everything from initial onboarding to daily operational management.
 
